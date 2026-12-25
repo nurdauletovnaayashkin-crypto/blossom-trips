@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlossomTrips</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>BlossomTrips</h1><p>Gentle journeys around the world</p></header>
+<main>
+  <form id="form" novalidate>
+    <input id="title" placeholder="Tour name" aria-label="Tour name">
+    <input id="country" placeholder="Country" aria-label="Country">
+    <input id="price" type="number" placeholder="Price, USD" aria-label="Price in USD">
+    <input id="days" type="number" placeholder="Days" aria-label="Days">
+    <button id="save">Create</button><button type="button" id="cancel">Clear</button>
+  </form>
+  <p id="message" role="alert"></p>
+  <input id="search" placeholder="Search tour or country" aria-label="Search">
+  <div class="scroll"><table><thead><tr><th>ID</th><th>Tour</th><th>Country</th><th>USD</th><th>Days</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
